@@ -1,0 +1,21 @@
+{
+  "name": "Nexus SecureBrowser",
+  "short_name": "Nexus",
+  "description": "Next-Gen Privacy Focused Browser Protocol",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#00ff41",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
